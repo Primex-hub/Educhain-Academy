@@ -14,7 +14,7 @@ Educhain-Academy is pre-1.0 and under active development. Security fixes land on
 
 Please **do not open a public issue** for security problems.
 
-Report privately using GitHub's [Security Advisories](https://github.com/Primex-tech-labs/Educhain-Academy/security/advisories/new)
+Report privately using GitHub's [Security Advisories](https://github.com/Primex-hub/Educhain-Academy/security/advisories/new)
 or email **security@educhain.academy** with:
 
 - A description of the issue and its impact
