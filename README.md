@@ -1,4 +1,4 @@
-![CI](https://github.com/Primex-tech-labs/Educhain-Academy/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Primex-hub/Educhain-Academy/actions/workflows/ci.yml/badge.svg)
 
 # Educhain-Academy
 
@@ -43,6 +43,8 @@ A learner generates a Stellar keypair. Their public key becomes their DID: `did:
 
 **2. Collect verifiable credentials (VCs)**
 Trusted issuers — universities, bootcamps, certifying bodies, training providers, and employers — sign JSON-LD credentials attesting to facts about the learner (course completed, skill mastered, assessment passed, certificate earned). The SHA-256 hash of each credential is anchored on-chain. The credential itself stays off-chain, preserving privacy.
+
+See the [issuer onboarding guide](docs/issuer-guide.md) for the testnet workflow.
 
 **3. Skill Score computed on-chain**
 The credit-oracle Soroban contract aggregates anchored VC hashes, on-chain learning-activity statistics, and completion records into a composite **Skill Score** from 300 to 850. Any employer, school, or verifier can query the score permissionlessly. The scoring weights are governed and upgradeable.
@@ -198,7 +200,7 @@ Full formula documentation with worked examples: [docs/scoring-spec.md](docs/sco
 
 ```bash
 # Clone the repo
-git clone https://github.com/Primex-tech-labs/Educhain-Academy
+git clone https://github.com/Primex-hub/Educhain-Academy
 cd Educhain-Academy
 
 # Install TypeScript dependencies
@@ -332,7 +334,7 @@ console.log(score.score); // e.g. 612
 | TypeScript SDK          | 🚧 In progress | `getScore` done, rest open           |
 | CLI tool                | 📋 Planned     |                                      |
 | Cross-contract vc_count | 📋 Planned     |                                      |
-| ZK proof layer          | 📋 Research    |                                      |
+| ZK proof layer          | 📋 Research    | See [zk-research.md](docs/zk-research.md) |
 | Governance contract     | 📋 Planned     |                                      |
 
 ---
@@ -365,7 +367,7 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and 
 
 ### How to contribute
 
-1. Browse [open issues](https://github.com/Primex-tech-labs/Educhain-Academy/issues) — look for `good first issue` to start
+1. Browse [open issues](https://github.com/Primex-hub/Educhain-Academy/issues) — look for `good first issue` to start
 2. Comment on the issue to signal you're working on it
 3. Fork the repo and create a branch: `git checkout -b feat/your-feature`
 4. Write your code with tests — `cargo test --workspace` must pass
