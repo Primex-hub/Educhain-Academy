@@ -25,7 +25,7 @@ If you need a throwaway key for testing, generate one with `stellar keys generat
 ## Setup
 
 ```bash
-git clone https://github.com/Primex-tech-labs/Educhain-Academy.git
+git clone https://github.com/Primex-hub/Educhain-Academy.git
 cd Educhain-Academy
 pnpm install
 cargo test --workspace
