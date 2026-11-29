@@ -21,5 +21,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Deployment script (`scripts/deploy.sh`)
 - Docs: architecture, DID method spec, scoring spec
 
-[Unreleased]: https://github.com/Primex-tech-labs/Educhain-Academy/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Primex-tech-labs/Educhain-Academy/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Primex-hub/Educhain-Academy/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Primex-hub/Educhain-Academy/releases/tag/v0.1.0
